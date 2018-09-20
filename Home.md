@@ -39,7 +39,7 @@ Neptune的整体设计架构图
 
 ## 如何接入
 
-* [宿主程序开发指南]()
-* [插件程序开发指南]()
-* [Sample工程示例]()
-* [Neptune框架调试]()
+* [宿主程序开发指南](https://github.com/iqiyi/Neptune/wiki/%E5%AE%BF%E4%B8%BB%E7%A8%8B%E5%BA%8F%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
+* [插件程序开发指南](https://github.com/iqiyi/Neptune/wiki/%E6%8F%92%E4%BB%B6%E7%A8%8B%E5%BA%8F%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
+* [Sample工程示例](https://github.com/iqiyi/Neptune/wiki/Sample%E5%B7%A5%E7%A8%8B%E8%BF%90%E8%A1%8C%E7%A4%BA%E4%BE%8B)
+* [Neptune框架调试](https://github.com/iqiyi/Neptune/wiki/Neptune%E6%A1%86%E6%9E%B6%E8%B0%83%E8%AF%95)
